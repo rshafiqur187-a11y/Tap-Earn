@@ -1,0 +1,13 @@
+{
+  "name": "tap-earn-bot",
+  "version": "1.0.0",
+  "description": "Telegram mini app for earning & admin management",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.14.2",
+    "lowdb": "^6.0.1"
+  }
+}
